@@ -1,5 +1,5 @@
 import './App.css'
-import Course from './course'
+import Course from './Course.jsx'
 function App() {
   return (
     <>
